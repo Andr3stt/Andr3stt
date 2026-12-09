@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150">
-  <rect width="560" height="150" rx="16" fill="#0d1b2e" stroke="#1f4b7a"/>
-  <text x="28" y="48" fill="#4da3ff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">DESTAQUE</text>
-  <text x="28" y="86" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="800">ClickDesk</text>
-  <text x="28" y="118" fill="#b7d4f2" font-family="Segoe UI, Arial, sans-serif" font-size="16">Chamados · web, desktop, mobile e IA</text>
+  <defs>
+    <linearGradient id="cd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F28A1A"/>
+      <stop offset="100%" stop-color="#e06f00"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="150" rx="16" fill="#1a1208" stroke="#F28A1A"/>
+  <rect width="8" height="150" rx="4" fill="url(#cd)"/>
+  <text x="36" y="48" fill="#F28A1A" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">CLICKDESK</text>
+  <text x="36" y="86" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="800">Central de suporte</text>
+  <text x="36" y="118" fill="#ffd7a8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Web · desktop · mobile · IA</text>
 </svg>
