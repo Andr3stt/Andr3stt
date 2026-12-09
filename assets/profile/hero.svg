@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2a55"/>
+      <stop offset="55%" stop-color="#061224"/>
+      <stop offset="100%" stop-color="#02060e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <circle cx="90" cy="48" r="1.4" fill="#fff"/>
+  <circle cx="210" cy="90" r="1.2" fill="#9ecbff"/>
+  <circle cx="1040" cy="60" r="1.6" fill="#fff"/>
+  <circle cx="1120" cy="140" r="1.2" fill="#4da3ff"/>
+  <circle cx="980" cy="200" r="1.3" fill="#fff" opacity="0.7"/>
+  <text x="72" y="118" fill="#4da3ff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">PRODUCT OWNER</text>
+  <text x="72" y="178" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="800">André Barbosa</text>
+  <text x="72" y="220" fill="#b7d4f2" font-family="Segoe UI, Arial, sans-serif" font-size="24">ClickDesk · ADS · UNIP · São José dos Campos</text>
+</svg>

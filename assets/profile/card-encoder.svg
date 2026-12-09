@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150">
+  <rect width="560" height="150" rx="16" fill="#0d1b2e" stroke="#1f4b7a"/>
+  <text x="28" y="48" fill="#4da3ff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">APP</text>
+  <text x="28" y="86" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="800">Codificador</text>
+  <text x="28" y="118" fill="#b7d4f2" font-family="Segoe UI, Arial, sans-serif" font-size="16">Codificar e decodificar texto</text>
+</svg>
