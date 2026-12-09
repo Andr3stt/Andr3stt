@@ -15,7 +15,7 @@
 Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamados com web, desktop, mobile e apoio de IA. Estudo **Análise e Desenvolvimento de Sistemas** na **UNIP**, em São José dos Campos.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=4DA3FF&center=true&vCenter=true&width=760&lines=Backlog%2C+sprints+e+crit%C3%A9rios+de+pronto;Web+%2B+desktop+%2B+mobile;PIM+IV+entregue+em+2025" alt="Backlog, sprints e critérios de pronto. Web, desktop e mobile. PIM IV entregue em 2025." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=700&amp;color=4DA3FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Backlog%2C+sprints+e+crit%C3%A9rios+de+pronto;Web+%2B+desktop+%2B+mobile;PIM+IV+entregue+em+2025" alt="Backlog, sprints e critérios de pronto" />
 </p>
 
 ## Projetos
@@ -56,7 +56,7 @@ Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamad
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,cs,react,js,html,css,git,github&perline=9" alt="Java, Spring, C#, React, JavaScript, HTML, CSS, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=java,spring,cs,react,js,html,css,git,github&amp;perline=9" alt="Java, Spring, C#, React, JavaScript, HTML, CSS, Git e GitHub" />
 </p>
 
 | Foco | O que uso |
@@ -66,8 +66,8 @@ Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamad
 | **Dados e IA** | SQL Server, API REST, Gemini |
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Andr3stt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4da3ff&icon_color=4da3ff" alt="Estatísticas do GitHub de André Barbosa" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andr3stt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4da3ff" alt="Linguagens mais usadas" height="165" />
+  <img src="assets/profile/stats.svg" height="165" alt="15 repositórios públicos, 1 star, 3 forks, 3 seguidores" />
+  <img src="assets/profile/langs.svg" height="165" alt="JavaScript, CSS e Java" />
 </p>
 
 ## Vamos conversar
