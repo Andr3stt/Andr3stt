@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile/hero.svg" width="100%" alt="André Barbosa — Product Owner, ADS na UNIP, São José dos Campos" />
+  <img src="assets/profile/hero.svg" width="720" alt="André Barbosa — Product Owner, ADS na UNIP, São José dos Campos" />
 </p>
 
 <p align="center">
@@ -21,11 +21,7 @@ Sou **André Barbosa**, estudante de **Análise e Desenvolvimento de Sistemas** 
 ## ClickDesk
 
 <p align="center">
-  <a href="https://github.com/Andr3stt/ClickDesk"><img src="assets/profile/clickdesk-login.jpg" width="100%" alt="Tela de login do ClickDesk" /></a>
-</p>
-
-<p align="center">
-  <img src="assets/profile/card-clickdesk.svg" width="100%" alt="ClickDesk — web, desktop, mobile e IA" />
+  <a href="https://github.com/Andr3stt/ClickDesk"><img src="assets/profile/clickdesk-login.jpg" width="420" alt="Tela de login do ClickDesk" /></a>
 </p>
 
 Sistema de chamados para pequenas e médias empresas. Atuei como **Product Owner** em um time de 4. O **PIM IV** foi entregue em novembro de 2025; o produto e o TCC seguem em evolução.
@@ -62,7 +58,7 @@ Sistema de chamados para pequenas e médias empresas. Atuei como **Product Owner
 Aberto a entrevistas e a uma conversa sobre produto e o ClickDesk.
 
 <p align="center">
-  <img src="assets/profile/footer.svg" width="100%" alt="Aberto a entrevistas. Vamos conversar sobre produto e código." />
+  <img src="assets/profile/footer.svg" width="720" alt="Aberto a entrevistas. Vamos conversar sobre produto e código." />
 </p>
 
 <p align="center">
