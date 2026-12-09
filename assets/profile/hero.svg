@@ -12,7 +12,7 @@
   <circle cx="1040" cy="60" r="1.6" fill="#fff"/>
   <circle cx="1120" cy="140" r="1.2" fill="#4da3ff"/>
   <circle cx="980" cy="200" r="1.3" fill="#fff" opacity="0.7"/>
-  <text x="72" y="118" fill="#4da3ff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">PRODUCT OWNER</text>
+  <text x="72" y="118" fill="#4da3ff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">DESENVOLVEDOR</text>
   <text x="72" y="178" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="800">André Barbosa</text>
   <text x="72" y="220" fill="#b7d4f2" font-family="Segoe UI, Arial, sans-serif" font-size="24">ClickDesk · ADS · UNIP · São José dos Campos</text>
 </svg>

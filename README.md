@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile/hero.svg" width="100%" alt="André Barbosa — Product Owner no ClickDesk, ADS na UNIP, São José dos Campos" />
+  <img src="assets/profile/hero.svg" width="100%" alt="André Barbosa — desenvolvedor, ADS na UNIP, São José dos Campos" />
 </p>
 
 <p align="center">
@@ -10,12 +10,12 @@
   <a href="https://github.com/Andr3stt/ClickDesk"><img src="assets/profile/btn-github.svg" width="160" alt="Abrir o ClickDesk" /></a>
 </p>
 
-## Eu conduzo produto e entrego software.
+## Eu desenvolvo software.
 
-Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamados com web, desktop, mobile e apoio de IA. Estudo **Análise e Desenvolvimento de Sistemas** na **UNIP**, em São José dos Campos.
+Sou **André Barbosa**, **desenvolvedor** no **ClickDesk**: um sistema de chamados com web, desktop, mobile e apoio de IA. Estudo **Análise e Desenvolvimento de Sistemas** na **UNIP**, em São José dos Campos.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=700&amp;color=4DA3FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Backlog%2C+sprints+e+crit%C3%A9rios+de+pronto;Web+%2B+desktop+%2B+mobile;PIM+IV+entregue+em+2025" alt="Backlog, sprints e critérios de pronto" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=700&amp;color=4DA3FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Java%2C+C%23+e+React+Native;Web+%2B+desktop+%2B+mobile;PIM+IV+entregue+em+2025" alt="Java, C# e React Native" />
 </p>
 
 ## Projeto em destaque
@@ -24,7 +24,7 @@ Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamad
   <a href="https://github.com/Andr3stt/ClickDesk"><img src="assets/profile/card-clickdesk.svg" width="80%" alt="ClickDesk — chamados com web, desktop, mobile e IA" /></a>
 </p>
 
-**ClickDesk** é o sistema de suporte que eu conduzo como Product Owner, em um time de 4. O PIM IV foi entregue em novembro de 2025 e o produto segue em evolução (TCC).
+**ClickDesk** é o sistema de suporte em que eu atuo como desenvolvedor, em um time de 4. O PIM IV foi entregue em novembro de 2025 e o produto segue em evolução (TCC).
 
 [Abrir repositório →](https://github.com/Andr3stt/ClickDesk) · [Ver no portfólio →](https://playful-halva-c8802a.netlify.app)
 
@@ -42,7 +42,7 @@ Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamad
 
 | Foco | O que uso |
 | --- | --- |
-| **Produto** | Scrum, backlog, critérios de pronto e de feito, PMBOK, UML |
+| **Práticas** | Scrum, Git, UML, API REST |
 | **Desenvolvimento** | Java, Spring Boot, C#, JavaScript, React Native |
 | **Dados e IA** | SQL Server, API REST, Gemini |
 
@@ -53,7 +53,7 @@ Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamad
 
 ## Vamos conversar
 
-Estou aberto a entrevistas e a uma conversa sobre o ClickDesk e o trabalho de Product Owner.
+Estou aberto a entrevistas e a uma conversa sobre desenvolvimento e o ClickDesk.
 
 <p align="center">
   <img src="assets/profile/footer.svg" width="100%" alt="Aberto a entrevistas. Vamos conversar sobre produto e código." />
