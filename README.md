@@ -11,6 +11,8 @@
 <p align="center">
   <a href="https://playful-halva-c8802a.netlify.app">Portfólio</a>
   ·
+  <a href="https://github.com/Andr3stt/portfolio">Código do site</a>
+  ·
   <a href="mailto:aluis.sjc762@gmail.com">E-mail</a>
   ·
   <a href="https://github.com/Andr3stt/ClickDesk">ClickDesk</a>
