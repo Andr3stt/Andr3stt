@@ -18,34 +18,15 @@ Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamad
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=700&amp;color=4DA3FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Backlog%2C+sprints+e+crit%C3%A9rios+de+pronto;Web+%2B+desktop+%2B+mobile;PIM+IV+entregue+em+2025" alt="Backlog, sprints e critérios de pronto" />
 </p>
 
-## Projetos
+## Projeto em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Andr3stt/ClickDesk"><img src="assets/profile/card-clickdesk.svg" width="100%" alt="ClickDesk — chamados com web, desktop, mobile e IA" /></a>
-      <p><strong>ClickDesk</strong> é o sistema de suporte que eu conduzo como Product Owner, em um time de 4. O PIM IV foi entregue em novembro de 2025 e o produto segue em evolução.</p>
-      <p><a href="https://github.com/Andr3stt/ClickDesk">Abrir repositório →</a> · <a href="https://playful-halva-c8802a.netlify.app">Ver no portfólio →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Andr3stt/CLI-Books-Finder"><img src="assets/profile/card-books.svg" width="100%" alt="CLI Books Finder — busca de livros no terminal" /></a>
-      <p><strong>CLI Books Finder</strong> consulta a Gutendex API e mostra livros direto no terminal.</p>
-      <p><a href="https://github.com/Andr3stt/CLI-Books-Finder">Abrir repositório →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Andr3stt/Projeto-de-Codificador"><img src="assets/profile/card-encoder.svg" width="100%" alt="Codificador de texto" /></a>
-      <p><strong>Codificador de texto</strong> recebe uma mensagem e devolve a versão codificada ou o texto original.</p>
-      <p><a href="https://github.com/Andr3stt/Projeto-de-Codificador">Abrir repositório →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Andr3stt/API-for-forum"><img src="assets/profile/card-forum.svg" width="100%" alt="API de fórum" /></a>
-      <p><strong>API de fórum</strong> expõe um backend REST para discussões, separado da interface.</p>
-      <p><a href="https://github.com/Andr3stt/API-for-forum">Abrir repositório →</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Andr3stt/ClickDesk"><img src="assets/profile/card-clickdesk.svg" width="80%" alt="ClickDesk — chamados com web, desktop, mobile e IA" /></a>
+</p>
+
+**ClickDesk** é o sistema de suporte que eu conduzo como Product Owner, em um time de 4. O PIM IV foi entregue em novembro de 2025 e o produto segue em evolução (TCC).
+
+[Abrir repositório →](https://github.com/Andr3stt/ClickDesk) · [Ver no portfólio →](https://playful-halva-c8802a.netlify.app)
 
 ## Em números
 
@@ -72,7 +53,7 @@ Sou **André Barbosa**, **Product Owner** no **ClickDesk**: um sistema de chamad
 
 ## Vamos conversar
 
-Estou aberto a entrevistas e a uma conversa sobre o ClickDesk, produto e os projetos do GitHub.
+Estou aberto a entrevistas e a uma conversa sobre o ClickDesk e o trabalho de Product Owner.
 
 <p align="center">
   <img src="assets/profile/footer.svg" width="100%" alt="Aberto a entrevistas. Vamos conversar sobre produto e código." />
